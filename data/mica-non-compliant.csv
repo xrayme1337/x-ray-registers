@@ -1,8 +1,9 @@
 ﻿# Entities EU regulators list as non-compliant with MiCA
-# As of 16 Nov 2026 · 216 entries
+# As of 23 Nov 2026 · 217 entries
 # Source: ESMA, interim MiCA register · ties to players are X-RAY's
-# Sample: the first 50 of 216 rows. The whole list: https://x-ray.me/registers/mica-non-compliant · an agent reads it in full over MCP: https://x-ray.me/docs/connect
+# Sample: the first 50 of 217 rows. The whole list: https://x-ray.me/registers/mica-non-compliant · an agent reads it in full over MCP (get_register): https://x-ray.me/docs/connect
 Entity,Website,Regulator,Decision,Reason,Player on X-RAY
+Swipelux OÜ,swipelux.com,Estonia · Estonian Financial Supervision Authority (EFSA),18 Nov 2026,"Swipelux OÜ’s website indicates that it may provide crypto-asset services which, pursuant to Regulation (EU) 2023/1114 of the European Parliament and Council…",—
 Renditanzia,renditanzia-it.com,Italy · Commissione Nazionale per le Societa e la Borsa (CONSOB),4 Nov 2026,—,—
 Beaver Dealer UAB,beaverdealer.com,Lithuania · Bank of Lithuania (LSC),3 Nov 2026,c. exchange of crypto-assets for funds | d. exchange of crypto-assets for other crypto-assets,—
 Bitstore Europe UAB,bit.store,Lithuania · Bank of Lithuania (LSC),3 Nov 2026,a. providing custody and administration of crypto-assets on behalf of clients | c. exchange of crypto-assets for funds |j. providing transfer services for…,—
@@ -52,4 +53,3 @@ Cervo Rendisco,cervo-rendisco.com,Italy · Commissione Nazionale per le Societa 
 Corona Fondenza,corona-fondenza.net,Italy · Commissione Nazionale per le Societa e la Borsa (CONSOB),22 Jul 2026,—,—
 Flandenzo,flandenzo-it.org,Italy · Commissione Nazionale per le Societa e la Borsa (CONSOB),22 Jul 2026,—,—
 Kortex,kortexbit.com,Italy · Commissione Nazionale per le Societa e la Borsa (CONSOB),8 Jul 2026,—,—
-Reversal Investment Group,reversalsimgroup.com,Italy · Commissione Nazionale per le Societa e la Borsa (CONSOB),8 Jul 2026,—,—

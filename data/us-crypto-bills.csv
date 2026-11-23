@@ -1,7 +1,7 @@
 ﻿# Crypto bills in the US Congress
-# As of 17 Nov 2026 · 69 entries
+# As of 23 Nov 2026 · 70 entries
 # Source: Congress.gov (Library of Congress)
-# Sample: the first 50 of 69 rows. The whole list: https://x-ray.me/registers/us-crypto-bills · an agent reads it in full over MCP: https://x-ray.me/docs/connect
+# Sample: the first 50 of 70 rows. The whole list: https://x-ray.me/registers/us-crypto-bills · an agent reads it in full over MCP (get_register): https://x-ray.me/docs/connect
 Bill,Title,Introduced,Latest action,On
 H.R. 10357 (119th Congress),Digital Asset Tax Certainty Act,14 Sep 2026,Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 38 - 5.,16 Sep 2026
 H.R. 2978 (119th Congress),GUARD Act,21 Apr 2025,Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 627.,16 Sep 2026

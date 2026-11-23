@@ -1,9 +1,15 @@
 ﻿# Crypto-asset white papers notified under MiCA
-# As of 16 Nov 2026 · 1,005 entries
+# As of 23 Nov 2026 · 1,007 entries
 # Source: ESMA, interim MiCA register · ties to players are X-RAY's
-# Sample: the first 50 of 1,005 rows. The whole list: https://x-ray.me/registers/mica-white-papers · an agent reads it in full over MCP: https://x-ray.me/docs/connect
+# Sample: the first 50 of 1,007 rows. The whole list: https://x-ray.me/registers/mica-white-papers · an agent reads it in full over MCP (get_register): https://x-ray.me/docs/connect
 Offeror,Brands,Home state,Record updated,Drawn up by,Offered in,Player on X-RAY
+Asimov Ltd,—,Netherlands · Netherlands Authority for the Financial Markets (AFM),20 Nov 2026,—,30 states,—
+CANOPY NETWORK CORP.,—,Netherlands · Netherlands Authority for the Financial Markets (AFM),13 Nov 2026,—,30 states,—
+Heldfor GmbH,—,Germany · Federal Financial Supervisory Authority (BaFin),13 Nov 2026,—,27 states,—
+Bright Signal Invest AS,—,Norway · Norwegian Financial Supervisory Authority (Finanstilsynet),12 Nov 2026,—,29 states,—
 Bera Chain Foundation,—,Malta · Malta Financial Services Authority (MFSA),10 Nov 2026,—,—,OKX
+Crypto Risk Metrics GmbH,—,Germany · Federal Financial Supervisory Authority (BaFin),10 Nov 2026,—,30 states,—
+Crypto Risk Metrics GmbH,—,Germany · Federal Financial Supervisory Authority (BaFin),10 Nov 2026,—,30 states,—
 Knowledge Process SA,—,France · Autorité des Marchés Financiers (AMF),10 Nov 2026,—,30 states,—
 Kor Technologies Issuer Inc.,—,Malta · Malta Financial Services Authority (MFSA),10 Nov 2026,—,—,—
 Layer 69 Inc.,—,Malta · Malta Financial Services Authority (MFSA),10 Nov 2026,—,—,—
@@ -13,7 +19,7 @@ Strato Foundation,—,Ireland · Central Bank of Ireland (CBI),6 Nov 2026,—,�
 Teroxx Rewards Ltd,—,Cyprus · Cyprus Securities and Exchange Commission (CySEC),6 Nov 2026,—,—,—
 Anoma Foundation,—,Ireland · Central Bank of Ireland (CBI),2 Nov 2026,—,—,—
 Anoma Foundation,—,Ireland · Central Bank of Ireland (CBI),2 Nov 2026,—,—,—
-Bright Signal Invest AS,—,Norway · Norwegian Financial Supervisory Authority (Finanstilsynet),2 Nov 2026,—,—,—
+infinifi Foundation,—,Netherlands · Netherlands Authority for the Financial Markets (AFM),2 Nov 2026,—,30 states,—
 Pairo Foundation,—,Ireland · Central Bank of Ireland (CBI),2 Nov 2026,—,—,—
 PVP Group Limited,—,Ireland · Central Bank of Ireland (CBI),2 Nov 2026,—,—,c8ntinuum
 The AntSeed Foundation,—,Ireland · Central Bank of Ireland (CBI),2 Nov 2026,—,—,—
@@ -47,9 +53,3 @@ Crypto Risk Metrics GmbH,—,Germany · Federal Financial Supervisory Authority 
 Crypto Risk Metrics GmbH,—,Germany · Federal Financial Supervisory Authority (BaFin),5 Oct 2026,—,30 states,—
 Crypto Risk Metrics GmbH,—,Germany · Federal Financial Supervisory Authority (BaFin),5 Oct 2026,—,30 states,—
 Crypto Risk Metrics GmbH,—,Germany · Federal Financial Supervisory Authority (BaFin),5 Oct 2026,—,30 states,—
-Axenor Holdings OÜ,—,Estonia · Estonian Financial Supervision Authority (EFSA),2 Oct 2026,—,30 states,—
-Axis Robotics Limited,—,Ireland · Central Bank of Ireland (CBI),2 Oct 2026,—,—,Axis Robotics
-COMPANY ZERO LLC,—,Ireland · Central Bank of Ireland (CBI),2 Oct 2026,—,—,Decred
-Crypto Risk Metrics GmbH,—,Germany · Federal Financial Supervisory Authority (BaFin),2 Oct 2026,—,30 states,—
-Hibachi PTE Ltd,—,Netherlands · Netherlands Authority for the Financial Markets (AFM),2 Oct 2026,—,30 states,—
-Open Protocol Labs Ltd,—,Ireland · Central Bank of Ireland (CBI),2 Oct 2026,—,—,—

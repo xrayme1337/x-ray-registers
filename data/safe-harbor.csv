@@ -1,8 +1,9 @@
 ﻿# Protocols that adopted the SEAL Safe Harbor agreement
-# As of 16 Nov 2026 · 15 entries
+# As of 23 Nov 2026 · 16 entries
 # Source: SEAL Safe Harbor registry (on-chain) · ties to players are X-RAY's
 # The whole list: https://x-ray.me/registers/safe-harbor
 Protocol,Adopted,Bounty,Chains in scope,Whitehat identity,Player on X-RAY
+NAVI Protocol,16 Nov 2026,10% up to $300K,1,named,NAVI Protocol
 Cetus Protocol,19 Oct 2026,"10% up to $1.0M, kept from the rescued funds",1,named,Cetus
 1inch,10 Aug 2026,10% up to $500K,15,pseudonymous,1Inch
 Accountable Protocol,5 Aug 2026,"10% up to $150K, kept from the rescued funds",6,anonymous,Accountable
