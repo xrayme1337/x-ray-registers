@@ -1,55 +1,55 @@
 ﻿# Ethereum layer 2s by stage and value secured
-# As of 23 Nov 2026 · 90 entries
+# As of 30 Nov 2026 · 90 entries
 # Source: L2BEAT (MIT) · ties to players are X-RAY's
 # Sample: the first 50 of 90 rows. The whole list: https://x-ray.me/registers/l2-stages · an agent reads it in full over MCP (get_register): https://x-ray.me/docs/connect
 Project,Type,Stage,Stack,Data availability,Value secured,Player on X-RAY
-Base Chain,Optimistic Rollup,Stage 1,OP Stack,Ethereum with blobs,$13.75B,Base
-Arbitrum One,Optimistic Rollup,Stage 1,Arbitrum,Ethereum with blobs,$8.82B,Arbitrum
+Base Chain,Optimistic Rollup,Stage 1,OP Stack,Ethereum with blobs,$13.59B,Base
+Arbitrum One,Optimistic Rollup,Stage 1,Arbitrum,Ethereum with blobs,$8.40B,Arbitrum
 Hyperliquid,Other,Not applicable,—,Custom DA solution,$5.67B,Hyperliquid
-Polygon PoS,Other,Not applicable,—,Custom DA solution,$3.79B,Polygon
-Robinhood Chain,Other,Stage 0,Arbitrum,Ethereum with blobs,$1.99B,Robinhood Chain
-OP Mainnet,Optimistic Rollup,Stage 1,OP Stack,Ethereum with blobs,$1.28B,Optimism
-Mantle,ZK Rollup,Stage 0,OP Stack,Ethereum with blobs,$986.7M,Mantle
-Ink,Optimistic Rollup,Stage 1,OP Stack,Ethereum with blobs,$867.8M,Ink
-Lighter,ZK Rollup,Stage 0 (under review),—,Ethereum with blobs,$828.9M,Lighter
-Whitechain,Other,Stage 0,OP Stack,Ethereum with blobs,$364.0M,—
-X Layer,Other,Not applicable,"OP Stack, Agglayer CDK",Ethereum with blobs,$282.8M,X Layer
-Starknet,ZK Rollup,Stage 1,SN Stack,Ethereum with blobs,$277.1M,Starknet
-Celo,Optimium,Stage 0,OP Stack,EigenDA with DA Verifier,$263.2M,Celo
-Linea,ZK Rollup,Stage 0,—,Ethereum with blobs,$250.4M,Linea Bridge
-World Chain,Other,Stage 0,OP Stack,Ethereum with blobs,$229.2M,World Chain
-Gnosis Chain,Other,Not applicable,—,Custom DA solution,$213.0M,Gnosis
-ZKsync Era,ZK Rollup,Stage 0,ZK Stack,Ethereum with blobs,$174.8M,zkSync
-Fraxtal,Other,Stage 0,OP Stack,Custom DA solution,$148.9M,Frax Finance
-Ronin,Other,Stage 0 (under review),OP Stack,EigenDA,$144.6M,Ronin
-Morph,Optimistic Rollup,Stage 0,—,Ethereum with blobs,$130.7M,—
-Derive V3,Other,Stage 0,—,Celestia,$98.8M,—
-Unichain,Optimistic Rollup,Stage 1,OP Stack,Ethereum with blobs,$96.2M,Uniswap Labs
-Lighter on Robinhood,Other,Stage 0,—,Ethereum with blobs,$86.5M,—
-MegaETH,Other,Stage 0,OP Stack,EigenDA,$82.1M,MegaETH
-Manta Pacific,Other,Stage 0,OP Stack,Celestia,$72.5M,Manta CeDeFi
-BOB,Other,Stage 0 (under review),OP Stack,Ethereum with blobs,$56.7M,BOB Bridge
-Plume Network,Other,Stage 0,Arbitrum,Data Availability Committee,$51.2M,Plume
-Katana,ZK Rollup,Stage 0 (under review),"Agglayer CDK, OP Stack",Ethereum with blobs,$38.7M,—
-Scroll,ZK Rollup,Stage 0,—,Ethereum with blobs,$29.6M,Scroll Bridge
-SX Network,Other,Stage 0,Arbitrum,Data Availability Committee,$26.1M,—
-RISE,Other,Stage 0,OP Stack,EigenDA with DA Verifier,$25.7M,—
-ApeX Omni,Other,Stage 0,—,—,$25.3M,Apex
-Metis Andromeda,Other,Stage 0,OVM,Ethereum with blobs,$20.3M,Metis Bridge
-Paradex,Other,Not applicable,SN Stack,Data Availability Committee,$20.0M,—
-Cronos zkEVM,Other,Stage 0,ZK Stack,Custom DA solution,$17.7M,—
+Polygon PoS,Other,Not applicable,—,Custom DA solution,$3.73B,Polygon
+Robinhood Chain,Other,Not applicable,Arbitrum,Ethereum with blobs,$2.06B,Robinhood Chain
+OP Mainnet,Optimistic Rollup,Stage 1,OP Stack,Ethereum with blobs,$1.33B,Optimism
+Mantle,ZK Rollup,Stage 0,OP Stack,Ethereum with blobs,$955.7M,Mantle
+Lighter,ZK Rollup,Stage 0,—,Ethereum with blobs,$890.1M,Lighter
+Ink,Optimistic Rollup,Stage 1,OP Stack,Ethereum with blobs,$699.3M,Ink
+Whitechain,Other,Not applicable,OP Stack,Ethereum with blobs,$370.9M,—
+X Layer,Other,Not applicable,"OP Stack, Agglayer CDK",Ethereum with blobs,$287.5M,X Layer
+Celo,Optimium,Stage 0,OP Stack,EigenDA with DA Verifier,$264.9M,Celo
+Starknet,ZK Rollup,Stage 1,SN Stack,Ethereum with blobs,$261.7M,Starknet
+Gnosis Chain,Other,Not applicable,—,Custom DA solution,$251.6M,Gnosis
+Linea,ZK Rollup,Stage 0,—,Ethereum with blobs,$244.3M,Linea Bridge
+World Chain,Other,Not applicable,OP Stack,Ethereum with blobs,$234.4M,World Chain
+ZKsync Era,ZK Rollup,Stage 0,ZK Stack,Ethereum with blobs,$162.2M,zkSync
+Fraxtal,Other,Not applicable,OP Stack,Custom DA solution,$148.5M,Frax Finance
+Ronin,Other,Not applicable,OP Stack,EigenDA,$142.6M,Ronin
+Morph,Optimistic Rollup,Stage 0,—,Ethereum with blobs,$128.9M,—
+Unichain,Optimistic Rollup,Stage 1,OP Stack,Ethereum with blobs,$102.0M,Uniswap Labs
+Derive V3,Other,Not applicable,—,Celestia,$101.4M,—
+Lighter on Robinhood,Other,Not applicable,—,Ethereum with blobs,$86.0M,—
+MegaETH,Other,Not applicable,OP Stack,EigenDA,$71.0M,MegaETH
+Manta Pacific,Other,Not applicable,OP Stack,Celestia,$68.8M,Manta CeDeFi
+Plume Network,Other,Not applicable,Arbitrum,Data Availability Committee,$47.7M,Plume
+Katana,ZK Rollup,Stage 0,"Agglayer CDK, OP Stack",Ethereum with blobs,$38.0M,—
+SX Network,Other,Not applicable,Arbitrum,Data Availability Committee,$26.2M,—
+Scroll,ZK Rollup,Stage 0,—,Ethereum with blobs,$25.9M,Scroll Bridge
+RISE,Other,Not applicable,OP Stack,EigenDA with DA Verifier,$25.9M,—
+ApeX Omni,Other,Not applicable,—,—,$22.2M,Apex
+Metis Andromeda,Other,Not applicable,OVM,Ethereum with blobs,$19.9M,Metis Bridge
+Paradex,Other,Not applicable,SN Stack,Data Availability Committee,$19.7M,—
 Immutable zkEVM,Other,Not applicable,—,Custom DA solution,$17.2M,Immutable zkEVM
-Aevo,Other,Stage 0,OP Stack,EigenDA,$14.6M,Aevo
-Soneium,Other,Stage 0,OP Stack,Ethereum with blobs,$14.5M,—
-Fuel Ignition,Other,Not applicable,—,EigenDA,$13.8M,Fuel Bridge
-Abstract,ZK Rollup,Stage 0,ZK Stack,Ethereum with blobs,$12.4M,—
-ADI Chain,ZK Rollup,Stage 0,ZK Stack,Ethereum with calldata,$10.9M,ADI Bridge
-Taiko Alethia,ZK Rollup,Stage 0 (under review),Taiko,Ethereum with blobs,$10.6M,Taiko Bridge
+Cronos zkEVM,Other,Not applicable,ZK Stack,Custom DA solution,$16.2M,—
+Aevo,Other,Not applicable (under review),OP Stack,EigenDA,$14.6M,Aevo
+Fuel Ignition,Other,Not applicable,—,EigenDA,$13.6M,Fuel Bridge
+Soneium,Other,Not applicable,OP Stack,Ethereum with blobs,$13.1M,—
+Abstract,ZK Rollup,Stage 0,ZK Stack,Ethereum with blobs,$11.6M,—
+BOB,Other,Not applicable,OP Stack,Ethereum with blobs,$10.8M,BOB Bridge
 Haust Network,Other,Not applicable,Agglayer CDK,Custom DA solution,$10.5M,—
 Lumia Prism,Other,Not applicable,Agglayer CDK,Custom DA solution,$10.5M,Lumia
-ApeChain,Other,Stage 0,Arbitrum,"Data Availability Committee, Espresso",$8.8M,ApeCoin
-Zircuit,Other,Stage 0,OP Stack,Ethereum with blobs,$8.2M,Zircuit
-Polygon zkEVM,Other,Not applicable,Agglayer CDK,Custom DA solution,$7.6M,Polygon
-HashKey Chain,Other,Stage 0,OP Stack,Ethereum with blobs,$7.4M,HashKey Exchange
-Arbitrum Nova,Optimistic Rollup,Stage 0,Arbitrum,Ethereum with blobs,$7.4M,Arbitrum
-Mode Network,Other,Stage 0,OP Stack,Ethereum with blobs,$5.4M,—
+ADI Chain,ZK Rollup,Stage 0,ZK Stack,Ethereum with calldata,$10.4M,ADI Bridge
+Taiko Alethia,ZK Rollup,Stage 0,Taiko,Ethereum with blobs,$9.9M,Taiko Bridge
+ApeChain,Other,Not applicable,Arbitrum,"Data Availability Committee, Espresso",$8.5M,ApeCoin
+Zircuit,Other,Not applicable (under review),OP Stack,Ethereum with blobs,$8.1M,Zircuit
+Polygon zkEVM,Other,Not applicable,Agglayer CDK,Custom DA solution,$7.4M,Polygon
+HashKey Chain,Other,Not applicable,OP Stack,Ethereum with blobs,$7.3M,HashKey Exchange
+Arbitrum Nova,Optimistic Rollup,Stage 0,Arbitrum,Ethereum with blobs,$7.1M,Arbitrum
+Codex,Other,Not applicable (under review),OP Stack,Ethereum with blobs,$5.5M,—

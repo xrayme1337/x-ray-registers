@@ -1,5 +1,5 @@
 ﻿# MiCA stablecoin issuers: e-money and asset-referenced tokens
-# As of 23 Nov 2026 · 41 entries
+# As of 30 Nov 2026 · 41 entries
 # Source: ESMA, interim MiCA register · ties to players are X-RAY's
 # The whole list: https://x-ray.me/registers/mica-token-issuers
 Issuer,Brands,Token type,Home state,Notified,Token identifiers (DTI),Player on X-RAY
@@ -14,8 +14,8 @@ AllUnity GmbH,—,E-money token (EMT),Germany · Federal Financial Supervisory A
 AllUnity GmbH,—,E-money token (EMT),Germany · Federal Financial Supervisory Authority (BaFin),6 May 2026,"6TR5F3KKF, 7BN8BLGZH, HTKFL04WZ, JPJHD47F4",—
 SIA GR8 PAY,GR8.money,E-money token (EMT),Latvia · Latvijas Banka,21 Apr 2026,"5X779H3M3, 9JDH8QBV2",—
 SIA GR8 PAY,GR8.money,E-money token (EMT),Latvia · Latvijas Banka,21 Apr 2026,"FFBSF3LWN, PJM1C1PM6",—
-"BISON BANK, S.A.",—,E-money token (EMT),Portugal · Banco de Portugal (BdP),12 Mar 2026,"H5MHNTQW9, JQNWG6VL5",—
 "BISON BANK, S.A.",—,E-money token (EMT),Portugal · Banco de Portugal (BdP),12 Mar 2026,"5HSDQW767, F6CCFFX18",—
+"BISON BANK, S.A.",—,E-money token (EMT),Portugal · Banco de Portugal (BdP),12 Mar 2026,"H5MHNTQW9, JQNWG6VL5",—
 HEURO SAS,OuiTrust,E-money token (EMT),France · Autorité de Contrôle Prudentiel et de Resolution (ACPR),26 Feb 2026,"4ZTHF0N0H, DP1R488SF, TFGXFRD1J",—
 "Newrails, UAB",Newrails,E-money token (EMT),Lithuania · Bank of Lithuania,26 Jan 2026,—,—
 AllUnity GmbH,—,E-money token (EMT),Germany · Federal Financial Supervisory Authority (BaFin),19 Jan 2026,"D1PFLVZDZ, VP84J2JSS",—
@@ -39,8 +39,8 @@ SALVUS,—,E-money token (EMT),France · Autorité de Contrôle Prudentiel et de
 Banking Circle S.A.,Banking Circle,E-money token (EMT),Luxembourg · Commission de Surveillance du Secteur Financier (CSSF),28 Aug 2024,—,—
 Stable mint Ltd,Stable mint,E-money token (EMT),Malta · Malta Financial Services Authority,8 Aug 2024,—,—
 Société Générale - Forge,—,E-money token (EMT),France · Autorité de Contrôle Prudentiel et de Resolution (ACPR),16 Jul 2024,"7MV60JJTP, 8TF1FZX7H, 9XDHG5RZQ, LD6JM2JN2",EUR CoinVertible
+Circle Internet Financial Europe SAS,—,E-money token (EMT),France · Autorité de Contrôle Prudentiel et de Resolution (ACPR),1 Jul 2024,"13XTMPZT3, 8K83WVJ1T, CFNRB0HTD, FJM594L0V",Circle
 Circle Internet Financial Europe SAS,—,E-money token (EMT),France · Autorité de Contrôle Prudentiel et de Resolution (ACPR),1 Jul 2024,"2ZTG3NNVB, 45J6XJX7H, 4ZSZS1F4F, 54VFN74B3",Circle
-Circle Internet Financial Europe SAS,—,E-money token (EMT),France · Autorité de Contrôle Prudentiel et de Resolution (ACPR),1 Jul 2024,"13XTMPZT3, FJM594L0V, FMXXP963M, FZQ4WZNHC",Circle
 Société Générale - Forge,—,E-money token (EMT),France · Autorité de Contrôle Prudentiel et de Resolution (ACPR),1 Jul 2024,"24QFRJ6Q9, 3NG1PDSJM, 9W5C49FJV, BWFR5658W",EUR CoinVertible
 Paxos Issuance Europe Oy,Paxos EU,E-money token (EMT),Finland · Finanssivalvonta (FIN-FSA),29 Jun 2024,—,Paxos
 Paxos Issuance Europe Oy,Paxos EU,E-money token (EMT),Finland · Finanssivalvonta (FIN-FSA),29 Jun 2024,—,Paxos

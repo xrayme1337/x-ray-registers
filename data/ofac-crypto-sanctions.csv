@@ -1,5 +1,5 @@
 ﻿# OFAC-sanctioned entities with listed crypto addresses
-# As of 23 Nov 2026 · 37 entries
+# As of 30 Nov 2026 · 37 entries
 # Source: OFAC, Specially Designated Nationals list (US Treasury) · ties to players are X-RAY's
 # The whole list: https://x-ray.me/registers/ofac-crypto-sanctions
 Entity,Sanctions programs,Listed addresses,Assets,Player on X-RAY

@@ -1,38 +1,38 @@
 ﻿# Lido node operators by stake
-# As of 23 Nov 2026 · 33 entries
+# As of 27 Nov 2026 · 33 entries
 # Source: Lido contracts on Ethereum (Staking Router, Node Operators Registry, Curated Module v2) · ties to players are X-RAY's
 # The whole list: https://x-ray.me/registers/lido-node-operators
 Operator,Stake,Share of Lido,Validators,Player on X-RAY
-Launchnodes,"276,025 ETH",2.86%,"1,599",Launchnodes
-RockLogic GmbH,"275,813 ETH",2.86%,475,RockLogic
-Ebunker,"275,618 ETH",2.85%,"1,309",Ebunker
-MAVAN,"275,533 ETH",2.85%,675,Bitmine
-stakefish,"273,640 ETH",2.83%,643,stakefish
-Everstake,"273,223 ETH",2.83%,"1,163",Everstake
-Simply Staking,"272,756 ETH",2.83%,"3,403",Simply Staking
+Launchnodes,"274,265 ETH",2.84%,"1,544",Launchnodes
+RockLogic GmbH,"273,989 ETH",2.84%,418,RockLogic
+stakefish,"273,384 ETH",2.83%,635,stakefish
+MAVAN,"272,109 ETH",2.82%,568,Bitmine
 Stakely,"271,554 ETH",2.81%,680,Stakely
-HashKey Cloud,"270,036 ETH",2.80%,"4,196",HashKey Cloud
-Attestant (BVI) Limited,"264,676 ETH",2.74%,"3,682",Bitwise Asset Management
-Galaxy,"263,104 ETH",2.73%,"6,168",Galaxy
-Blockdaemon,"262,881 ETH",2.72%,"7,548",Blockdaemon
-SenseiNode,"262,755 ETH",2.72%,"4,154",SenseiNode
-Stakin by The Tie,"262,624 ETH",2.72%,"5,097",Stakin
-RockawayX Infra,"262,592 ETH",2.72%,"6,746",RockawayX
-ParaFi Technologies,"262,591 ETH",2.72%,"7,015",ParaFi Tech
-Prysm by Offchain Labs,"262,580 ETH",2.72%,"7,061",Offchain Labs
-Chainlayer,"262,559 ETH",2.72%,906,Chainlayer
-Staking Facilities,"262,435 ETH",2.72%,"4,530",Staking Facilities GmbH
+Everstake,"269,543 ETH",2.79%,922,Everstake
+HashKey Cloud,"268,052 ETH",2.78%,"4,134",HashKey Cloud
+Simply Staking,"266,805 ETH",2.77%,"2,659",Simply Staking
+Ebunker,"266,596 ETH",2.76%,896,Ebunker
+Blockdaemon,"262,881 ETH",2.73%,"7,548",Blockdaemon
+Chainlayer,"262,560 ETH",2.72%,658,Chainlayer
 P2P.org,"261,922 ETH",2.71%,819,P2P.org
 Figment,"261,504 ETH",2.71%,"8,053",Figment
-Twinstake,"261,344 ETH",2.71%,140,Twinstake
+Twinstake,"261,345 ETH",2.71%,140,Twinstake
 ChainSafe,"261,216 ETH",2.71%,"8,055",ChainSafe
-Develp,"261,152 ETH",2.71%,"7,994",Develp
 Allnodes,"261,120 ETH",2.71%,"8,060",Allnodes
-Kukis Global,"261,120 ETH",2.71%,"7,050",Kukis Global
 Solstice,"261,120 ETH",2.71%,"7,997",Solstice
-Sigma Prime,"261,108 ETH",2.71%,"5,456",Sigma Prime
-Gateway.fm AS,"261,024 ETH",2.70%,"8,006",Gateway.fm
-InfStones,"260,711 ETH",2.70%,"4,816",InfStones
+Gateway.fm AS,"261,024 ETH",2.71%,"8,006",Gateway.fm
+InfStones,"260,711 ETH",2.70%,"4,456",InfStones
+Stakin by The Tie,"260,611 ETH",2.70%,"4,908",Stakin
+Prysm by Offchain Labs,"260,597 ETH",2.70%,"6,813",Offchain Labs
 DSRV,"260,320 ETH",2.70%,"8,085",DSRV
-Blockscape,"259,968 ETH",2.69%,"8,056",Blockscape
+Blockscape,"259,968 ETH",2.70%,"8,056",Blockscape
+Kukis Global,"259,104 ETH",2.69%,"6,798",Kukis Global
+Attestant (BVI) Limited,"258,632 ETH",2.68%,"2,926",Bitwise Asset Management
+ParaFi Technologies,"258,626 ETH",2.68%,"6,767",ParaFi Tech
+RockawayX Infra,"258,561 ETH",2.68%,"6,494",RockawayX
+Sigma Prime,"257,142 ETH",2.67%,"4,960",Sigma Prime
+Develp,"257,120 ETH",2.67%,"7,805",Develp
+Galaxy,"257,056 ETH",2.67%,"5,412",Galaxy
 RockX,"253,440 ETH",2.63%,"7,920",RockX
+SenseiNode,"252,899 ETH",2.62%,"3,461",SenseiNode
+Staking Facilities,"250,532 ETH",2.60%,"3,786",Staking Facilities GmbH

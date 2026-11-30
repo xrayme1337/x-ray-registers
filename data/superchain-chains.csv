@@ -1,5 +1,5 @@
 ﻿# Superchain chains: the OP Stack networks in Optimism's registry
-# As of 23 Nov 2026 · 24 entries
+# As of 30 Nov 2026 · 24 entries
 # Source: Superchain Registry (ethereum-optimism, MIT © 2023 Optimism) · ties to players are X-RAY's
 # The whole list: https://x-ray.me/registers/superchain-chains
 Chain,Chain ID,Upgrade key,Fault proofs,Data availability,Gas token,Superchain upgrades,Player on X-RAY

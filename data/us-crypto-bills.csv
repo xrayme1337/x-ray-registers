@@ -1,5 +1,5 @@
 ﻿# Crypto bills in the US Congress
-# As of 23 Nov 2026 · 70 entries
+# As of 30 Nov 2026 · 70 entries
 # Source: Congress.gov (Library of Congress)
 # Sample: the first 50 of 70 rows. The whole list: https://x-ray.me/registers/us-crypto-bills · an agent reads it in full over MCP (get_register): https://x-ray.me/docs/connect
 Bill,Title,Introduced,Latest action,On

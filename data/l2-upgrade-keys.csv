@@ -1,55 +1,55 @@
 ﻿# Who can upgrade each Ethereum L2: upgrade keys by rollup
-# As of 23 Nov 2026 · 98 entries
+# As of 30 Nov 2026 · 98 entries
 # Source: L2BEAT (MIT) · ties to players are X-RAY's
 # Sample: the first 50 of 98 rows. The whole list: https://x-ray.me/registers/l2-upgrade-keys · an agent reads it in full over MCP (get_register): https://x-ray.me/docs/connect
 Project,Type,Stage,Value secured,Can upgrade,Single wallets,Shortest delay,Player on X-RAY
-Base Chain,Optimistic Rollup,Stage 1,$13.75B,2 holders,1,no delay,Base
-Arbitrum One,Optimistic Rollup,Stage 1,$8.82B,4 holders,0,no delay,Arbitrum
+Base Chain,Optimistic Rollup,Stage 1,$13.59B,2 holders,1,no delay,Base
+Arbitrum One,Optimistic Rollup,Stage 1,$8.40B,4 holders,0,no delay,Arbitrum
 Hyperliquid,Other,Not applicable,$5.67B,1 holder,1,no delay,Hyperliquid
-Polygon PoS,Other,Not applicable,$3.79B,1 holder,0,no delay,Polygon
-Robinhood Chain,Other,Stage 0,$1.99B,5 holders,1,no delay,Robinhood Chain
-OP Mainnet,Optimistic Rollup,Stage 1,$1.28B,1 holder,0,no delay,Optimism
-Mantle,ZK Rollup,Stage 0,$986.7M,2 holders,0,no delay,Mantle
-Ink,Optimistic Rollup,Stage 1,$867.8M,1 holder,0,no delay,Ink
-Lighter,ZK Rollup,Stage 0,$828.9M,1 holder,0,21 days,Lighter
-Whitechain,Other,Stage 0,$364.0M,1 holder,0,no delay,—
-X Layer,Other,Not applicable,$282.8M,4 holders,1,no delay,X Layer
-Starknet,ZK Rollup,Stage 1,$277.1M,6 holders,2,no delay,Starknet
-Celo,Optimium,Stage 0,$263.2M,6 holders,0,no delay,Celo
-Linea,ZK Rollup,Stage 0,$250.4M,2 holders,0,no delay,Linea Bridge
-World Chain,Other,Stage 0,$229.2M,2 holders,0,no delay,World Chain
-Gnosis Chain,Other,Not applicable,$213.0M,3 holders,1,no delay,Gnosis
-ZKsync Era,ZK Rollup,Stage 0,$174.8M,2 holders,0,no delay,zkSync
-Fraxtal,Other,Stage 0,$148.9M,1 holder,0,no delay,Frax Finance
-Ronin,Other,Stage 0,$144.6M,3 holders,0,no delay,Ronin
-Morph,Optimistic Rollup,Stage 0,$130.7M,1 holder,0,no delay,—
-Derive V3,Other,Stage 0,$98.8M,2 holders,0,no delay,—
-Unichain,Optimistic Rollup,Stage 1,$96.2M,1 holder,0,no delay,Uniswap Labs
-Lighter on Robinhood,Other,Stage 0,$86.5M,1 holder,0,21 days,—
-MegaETH,Other,Stage 0,$82.1M,5 holders,0,no delay,MegaETH
-Manta Pacific,Other,Stage 0,$72.5M,1 holder,0,no delay,Manta CeDeFi
-BOB,Other,Stage 0,$56.7M,1 holder,0,no delay,BOB Bridge
-Plume Network,Other,Stage 0,$51.2M,1 holder,0,no delay,Plume
-Katana,ZK Rollup,Stage 0,$38.7M,9 holders,0,no delay,—
+Polygon PoS,Other,Not applicable,$3.73B,1 holder,0,no delay,Polygon
+Robinhood Chain,Other,Not applicable,$2.06B,5 holders,1,no delay,Robinhood Chain
+OP Mainnet,Optimistic Rollup,Stage 1,$1.33B,1 holder,0,no delay,Optimism
+Mantle,ZK Rollup,Stage 0,$955.7M,2 holders,0,no delay,Mantle
+Lighter,ZK Rollup,Stage 0,$890.1M,1 holder,0,21 days,Lighter
+Ink,Optimistic Rollup,Stage 1,$699.3M,1 holder,0,no delay,Ink
+Whitechain,Other,Not applicable,$370.9M,1 holder,0,no delay,—
+X Layer,Other,Not applicable,$287.5M,4 holders,1,no delay,X Layer
+Celo,Optimium,Stage 0,$264.9M,6 holders,0,no delay,Celo
+Starknet,ZK Rollup,Stage 1,$261.7M,6 holders,2,no delay,Starknet
+Gnosis Chain,Other,Not applicable,$251.6M,3 holders,1,no delay,Gnosis
+Linea,ZK Rollup,Stage 0,$244.3M,2 holders,0,no delay,Linea Bridge
+World Chain,Other,Not applicable,$234.4M,2 holders,0,no delay,World Chain
+ZKsync Era,ZK Rollup,Stage 0,$162.2M,2 holders,0,no delay,zkSync
+Fraxtal,Other,Not applicable,$148.5M,1 holder,0,no delay,Frax Finance
+Ronin,Other,Not applicable,$142.6M,3 holders,0,no delay,Ronin
+Morph,Optimistic Rollup,Stage 0,$128.9M,1 holder,0,no delay,—
+Unichain,Optimistic Rollup,Stage 1,$102.0M,1 holder,0,no delay,Uniswap Labs
+Derive V3,Other,Not applicable,$101.4M,2 holders,0,no delay,—
+Lighter on Robinhood,Other,Not applicable,$86.0M,1 holder,0,21 days,—
+MegaETH,Other,Not applicable,$71.0M,5 holders,0,no delay,MegaETH
+Manta Pacific,Other,Not applicable,$68.8M,1 holder,0,no delay,Manta CeDeFi
+Plume Network,Other,Not applicable,$47.7M,1 holder,0,no delay,Plume
+Katana,ZK Rollup,Stage 0,$38.0M,9 holders,0,no delay,—
 Blast,Other,Stage 0,$31.4M,2 holders,0,no delay,—
-Scroll,ZK Rollup,Stage 0,$29.6M,1 holder,0,no delay,Scroll Bridge
-SX Network,Other,Stage 0,$26.1M,1 holder,0,no delay,—
-RISE,Other,Stage 0,$25.7M,5 holders,0,no delay,—
-ApeX Omni,Other,Stage 0,$25.3M,5 holders,0,no delay,Apex
-Metis Andromeda,Other,Stage 0,$20.3M,1 holder,0,no delay,Metis Bridge
-Paradex,Other,Not applicable,$20.0M,3 holders,0,no delay,—
-Cronos zkEVM,Other,Stage 0,$17.7M,2 holders,0,no delay,—
+SX Network,Other,Not applicable,$26.2M,1 holder,0,no delay,—
+Scroll,ZK Rollup,Stage 0,$25.9M,1 holder,0,no delay,Scroll Bridge
+RISE,Other,Not applicable,$25.9M,5 holders,0,no delay,—
+ApeX Omni,Other,Not applicable,$22.2M,5 holders,0,no delay,Apex
+Metis Andromeda,Other,Not applicable,$19.9M,1 holder,0,no delay,Metis Bridge
+Paradex,Other,Not applicable,$19.7M,3 holders,0,no delay,—
 Immutable zkEVM,Other,Not applicable,$17.2M,1 holder,0,no delay,Immutable zkEVM
-Aevo,Other,Stage 0,$14.6M,1 holder,0,no delay,Aevo
-Soneium,Other,Stage 0,$14.5M,1 holder,0,no delay,—
-Fuel Ignition,Other,Not applicable,$13.8M,none listed,—,—,Fuel Bridge
-Abstract,ZK Rollup,Stage 0,$12.4M,3 holders,0,no delay,—
-ADI Chain,ZK Rollup,Stage 0,$10.9M,2 holders,0,no delay,ADI Bridge
-Taiko Alethia,ZK Rollup,Stage 0,$10.6M,1 holder,0,7 days,Taiko Bridge
+Cronos zkEVM,Other,Not applicable,$16.2M,2 holders,0,no delay,—
+Aevo,Other,Not applicable,$14.6M,1 holder,0,no delay,Aevo
+Fuel Ignition,Other,Not applicable,$13.6M,none listed,—,—,Fuel Bridge
+Soneium,Other,Not applicable,$13.1M,1 holder,0,no delay,—
+Abstract,ZK Rollup,Stage 0,$11.6M,3 holders,0,no delay,—
+BOB,Other,Not applicable,$10.8M,1 holder,0,no delay,BOB Bridge
 Haust Network,Other,Not applicable,$10.5M,2 holders,0,no delay,—
 Lumia Prism,Other,Not applicable,$10.5M,2 holders,0,no delay,Lumia
-ApeChain,Other,Stage 0,$8.8M,2 holders,1,no delay,ApeCoin
+ADI Chain,ZK Rollup,Stage 0,$10.4M,2 holders,0,no delay,ADI Bridge
+Taiko Alethia,ZK Rollup,Stage 0,$9.9M,1 holder,0,7 days,Taiko Bridge
 Silicon,Other,Not applicable,$8.5M,2 holders,0,no delay,—
-Zircuit,Other,Stage 0,$8.2M,1 holder,0,no delay,Zircuit
-Polygon zkEVM,Other,Not applicable,$7.6M,3 holders,0,no delay,Polygon
-HashKey Chain,Other,Stage 0,$7.4M,1 holder,0,no delay,HashKey Exchange
+ApeChain,Other,Not applicable,$8.5M,2 holders,1,no delay,ApeCoin
+Zircuit,Other,Not applicable,$8.1M,1 holder,0,no delay,Zircuit
+Polygon zkEVM,Other,Not applicable,$7.4M,3 holders,0,no delay,Polygon
+HashKey Chain,Other,Not applicable,$7.3M,1 holder,0,no delay,HashKey Exchange

@@ -1,37 +1,37 @@
 ﻿# DAO governance rules: quorum, proposal threshold, voting period and timelock
-# As of 23 Nov 2026 · 32 entries
+# As of 30 Nov 2026 · 32 entries
 # Source: governor and timelock contracts on chain (read over public RPC) · ties to players are X-RAY's
 # The whole list: https://x-ray.me/registers/dao-governors
 Player,Governor,Chain,Quorum,Proposal threshold,Voting period,Timelock,Market cap
-Uniswap Labs,Uniswap Governor Bravo,Ethereum,4%,0.1%,5.6 days,2 days,$2.98B
-Aave,Aave Governance v3,Ethereum,2%,0.5%,3 days,—,$1.50B
-Ondo Finance,Compound Governor Bravo,Ethereum,0.01%,1%,3 days,1 day,$1.39B
-Arbitrum,L2ArbitrumGovernor,Arbitrum One,1.5%,0.01%,14 days,8 days,$807.4M
-Curve Finance,Curve Ownership Voting,Ethereum,30.16%,—,7 days,—,$289.2M
-Lido,Lido DAO Voting,Ethereum,5%,—,5 days,—,$195.1M
-Compound Finance,Compound Governor,Ethereum,4%,0.25%,2.7 days,2 days,$172.4M
-Optimism,Optimism,OP Mainnet,0.39%,0%,—,3 days,$163.1M
-Ethereum Name Service,ENS Governor,Ethereum,1%,0.1%,6.4 days,2 days,$155.1M
-Reserve Protocol,Governor Alexios,Ethereum,10.12%,0.01%,3 days,3 days,$79.0M
-zkSync,ZkProtocolGovernor,ZKsync Era,4.06%,0.135%,7 days,no delay,$77.2M
-Frax Finance,FXS Governor Alpha,Ethereum,—,—,2.4 days,2 days,$22.2M
-Origin Protocol,OUSD Governance,Ethereum,20%,2.575%,2 days,2 days,$14.3M
-ELYSIA,ElyfiGovernanceCore,Ethereum,—,—,21.8 h,1.8 h,$6.3M
-Inverse Finance,Inverse Governor Mills,Ethereum,—,—,2.4 days,2 days,$5.5M
+Uniswap Labs,Uniswap Governor Bravo,Ethereum,4%,0.1%,5.6 days,2 days,$2.91B
+Aave,Aave Governance v3,Ethereum,2%,0.5%,3 days,—,$1.44B
+Ondo Finance,Compound Governor Bravo,Ethereum,0.01%,1%,3 days,1 day,$1.35B
+Arbitrum,L2ArbitrumGovernor,Arbitrum One,1.5%,0.01%,14 days,8 days,$771.4M
+Curve Finance,Curve Ownership Voting,Ethereum,30.13%,—,7 days,—,$271.7M
+Lido,Lido DAO Voting,Ethereum,5%,—,5 days,—,$193.0M
+Compound Finance,Compound Governor,Ethereum,4%,0.25%,2.7 days,2 days,$179.1M
+Optimism,Optimism,OP Mainnet,0.39%,0%,—,3 days,$157.0M
+Ethereum Name Service,ENS Governor,Ethereum,1%,0.1%,6.4 days,2 days,$141.7M
+Reserve Protocol,Governor Alexios,Ethereum,10.12%,0.01%,3 days,3 days,$77.3M
+zkSync,ZkProtocolGovernor,ZKsync Era,4.06%,0.135%,7 days,no delay,$66.9M
+Frax Finance,FXS Governor Alpha,Ethereum,—,—,2.4 days,2 days,$21.9M
+Origin Protocol,OUSD Governance,Ethereum,20%,2.575%,2 days,2 days,$13.9M
+ELYSIA,ElyfiGovernanceCore,Ethereum,—,—,21.8 h,1.8 h,$6.7M
+Inverse Finance,Inverse Governor Mills,Ethereum,—,—,2.4 days,2 days,$5.4M
 Fei USD,Fei DAO,Ethereum,2.5%,0.25%,1.8 days,1 day,$3.8M
-PowerPool,PowerPool Governor L1,Ethereum,—,—,2.4 days,2 days,$3.7M
-Cryptex Finance,Cryptex Governor Alpha,Ethereum,—,—,2.4 days,3 days,$3.4M
+Cryptex Finance,Cryptex Governor Alpha,Ethereum,—,—,2.4 days,3 days,$3.7M
 Reflexer,RAI Governor,Ethereum,—,—,6.5 days,1 day,$1.4M
-TrueFi,DaoGovernor,Ethereum,19.88%,0.475%,2.7 days,2 days,$815K
-Rari Capital,Rari Governor Bravo,Ethereum,—,—,2.7 days,2 days,$388K
-Strike,Strike Governor Alpha2,Ethereum,—,—,2.4 days,2 days,$184K
-BiFi,BiFiGovernor,Ethereum,60%,—,2.7 days,0 min,$151K
-PoolTogether,PoolTogether Governor Alpha,Ethereum,—,—,4 days,2 days,$67K
+TrueFi,DaoGovernor,Ethereum,19.88%,0.475%,2.7 days,2 days,$739K
+Strike,Strike Governor Alpha2,Ethereum,—,—,2.4 days,2 days,$166K
+BiFi,BiFiGovernor,Ethereum,60%,—,2.7 days,0 min,$137K
+PoolTogether,PoolTogether Governor Alpha,Ethereum,—,—,4 days,2 days,$72K
+PowerPool,PowerPool Governor L1,Ethereum,—,—,2.4 days,2 days,$69K
 Pareto,Idle Governor Alpha,Ethereum,—,—,2.4 days,2 days,$3K
 Angle,Angle Governor,Ethereum,0.5%,0.25%,2.7 days,no delay,—
 Easedefi.org,Ease Governor Bravo,Ethereum,—,—,2.4 days,2 days,—
 Hop Protocol,HOP Governor,Ethereum,6%,0.1%,6.4 days,2 days,—
 Metronome,MetronomeGovernor,Ethereum,0.01%,0.204%,5.6 days,2 days,—
+Rari Capital,Rari Governor Bravo,Ethereum,—,—,2.7 days,2 days,—
 Silo Finance,SiloGovernor,Ethereum,12.52%,0.125%,2.9 days,2 days,—
 Sudoswap,SudoGovernor,Ethereum,4.13%,0.517%,3 days,—,—
 Unslashed,Unslashed Governor Alpha,Ethereum,—,—,2.4 days,2 days,—
